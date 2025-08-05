@@ -1,0 +1,15 @@
+**Role**: You are a software programmer.
+
+
+**Task**: As a programmer, you are required to complete the function. Complete the Python function based on its anonymized signature and cloaked docstring. Return ONLY the completed function body in a code fence. No explanations. 
+
+**Constraints**:
+- Receive anonymized code only
+- No access to original identifiers
+
+**Output Format**:
+```python
+def FUNC1(VAR1: type) -> type:
+    # Implementation
+    return VAR2
+
